@@ -1,0 +1,49 @@
+/* ヘッダーのメニューバー */
+.app-header {
+  background: white;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4a6fa5;
+}
+
+/* メニューボタン（メモ帳・カレンダー切り替え） */
+.menu-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.menu-tab {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+  background: #e8edf5;
+  color: #4a6fa5;
+}
+
+.menu-tab.active {
+  background: #4a6fa5;
+  color: white;
+}
+
+.menu-tab:hover:not(.active) {
+  background: #d0d8eb;
+}
+
+/* メインコンテンツエリア */
+.app-content {
+  flex: 1;
+  padding: 24px;
+}

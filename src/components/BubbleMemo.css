@@ -1,0 +1,63 @@
+.bubble {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 14px;
+  text-align: center;
+  position: relative;
+  /* シャボン玉の光沢感 */
+  box-shadow:
+    0 6px 20px rgba(100, 150, 240, 0.25),
+    inset 0 -4px 8px rgba(0,0,0,0.08),
+    inset 0 4px 8px rgba(255,255,255,0.7);
+}
+
+/* シャボン玉の光の反射（左上の白いハイライト） */
+.bubble::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  width: 28px;
+  height: 16px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 50%;
+  transform: rotate(-35deg);
+  filter: blur(3px);
+}
+
+/* 小さい反射 */
+.bubble::after {
+  content: '';
+  position: absolute;
+  top: 28px;
+  left: 30px;
+  width: 10px;
+  height: 6px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 50%;
+  transform: rotate(-35deg);
+  filter: blur(1px);
+}
+
+.bubble-title {
+  font-size: 12px;
+  font-weight: 700;
+  word-break: break-all;
+  line-height: 1.4;
+  position: relative;
+  z-index: 1;
+}
+
+.bubble-date {
+  font-size: 9px;
+  margin-top: 4px;
+  opacity: 0.8;
+  position: relative;
+  z-index: 1;
+}

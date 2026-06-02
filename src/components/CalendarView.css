@@ -1,0 +1,18 @@
+.calendar-wrap {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* カレンダーのイベントの色 */
+.fc-event {
+  background: #4a6fa5 !important;
+  border: none !important;
+  border-radius: 4px !important;
+}
+
+/* 今日の日付のハイライト */
+.fc-day-today {
+  background: #eef2ff !important;
+}

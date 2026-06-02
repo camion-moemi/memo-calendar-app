@@ -1,0 +1,30 @@
+.memo-board {
+  position: relative;
+  min-height: calc(100vh - 108px);
+}
+
+.bubbles-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 16px;
+}
+
+.add-bubble {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px dashed #4a6fa5;
+  background: transparent;
+  font-size: 32px;
+  color: #4a6fa5;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-bubble:hover {
+  background: #e8edf5;
+}
